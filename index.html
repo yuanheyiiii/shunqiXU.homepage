@@ -1636,6 +1636,18 @@
   /* 联系方式链接抬到故障动画层之上，保证命中可点 */
   #about a.gi-value[href] { position: relative; z-index: 7 !important; pointer-events: auto !important; }
   #about a.gi-value[href]:hover { text-decoration: underline; text-decoration-color: var(--gold, #C68A1F); }
+  /* GITHUB 行：底下的故障白条向右延长，容纳账号末尾多出的 i */
+  #about .gi-row-github { padding-right: 8% !important; }
+  #about .gi-row-github .gi-bar-extend {
+    position: absolute;
+    z-index: 1;
+    left: -6%; right: -14%; top: -1px; bottom: -1px;
+    background: rgba(255,255,255,0.965);
+    clip-path: polygon(0 6%, 99% 0, 100% 82%, 96% 100%, 2% 96%);
+    pointer-events: none;
+  }
+  #about .gi-row-github .gi-label,
+  #about .gi-row-github .gi-value { z-index: 4; }
   #about .gi-ticks {
     background: linear-gradient(180deg,
       transparent 0 8%, var(--gold-echo) 8% 17%, transparent 17% 32%,
@@ -1985,10 +1997,11 @@
             <span class="gi-label"><span class="bi-cn">邮箱</span><span class="bi-en">Email</span></span>
             <a class="gi-value" href="mailto:3579891579@qq.com">3579891579@qq.com</a>
           </div>
-          <div class="gi-row">
+          <div class="gi-row gi-row-github">
+            <span class="gi-bar-extend" aria-hidden="true"></span>
             <span class="gi-slice" aria-hidden="true"></span>
             <span class="gi-label">GITHUB</span>
-            <a class="gi-value" href="https://github.com/yuanheyiii" target="_blank" rel="noopener">https://github.com/yuanheyiii</a>
+            <a class="gi-value" href="https://github.com/yuanheyiiii" target="_blank" rel="noopener">https://github.com/yuanheyiiii</a>
           </div>
         </div>
       </div>
